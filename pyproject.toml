@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sphxtract"
+version = "0.1.0"
+description = "Aperture spectrophotometry of SPHEREx spectral images for lists of sources"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Charalambia Varnava", email = "c.varnava@cyi.ac.cy"}]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22", "astropy>=5.0", "cryptography>=3.4"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Astronomy",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+sphxtract = "sphxtract.cli:main"
+
+[project.urls]
+Repository = "https://github.com/ch-var/sphxtract"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
