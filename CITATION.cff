@@ -4,9 +4,11 @@ title: "sphxtract: aperture spectrophotometry of SPHEREx spectral images"
 version: 0.1.0
 date-released: 2026-12-19
 license: MIT
+doi: 10.5281/zenodo.25416736
 repository-code: "https://github.com/ch-var/sphxtract"
 authors:
   - family-names: Varnava
     given-names: Charalambia
+    orcid: https://orcid.org/0009-0004-6200-0919
     email: c.varnava@cyi.ac.cy
     affiliation: "Computation-based Science and Technology Research Center (CaSToRC), The Cyprus Institute"
