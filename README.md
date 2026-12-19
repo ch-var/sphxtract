@@ -88,7 +88,7 @@ The tests use synthetic cutouts and need no network access.
 
 ## Citation
 
-If you use `sphxtract`, please cite the software (Zenodo DOI in `CITATION.cff`) and
+If you use sphxtract, please cite the software (Varnava 2026, https://doi.org/10.5281/zenodo.25416736) and
 Varnava (in prep.), *Machine learning and causal inference with SPHEREx spectra of hard X-ray
 selected active galactic nuclei*.
 
